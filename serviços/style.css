@@ -1,6 +1,18 @@
+.p{
+    max-width: 68ch;
+    color: var(--text-muted);
+}
+.h1{ font-size: clamp(var(--text-2xl), 5vw, var(--text-3xl)); }
+.h2{ font-size: clamp(1.75rem, 3.5vw, var(--text-2xl)); }
 .servicosEProdutos{
-    background-color: rgb(18, 29, 78);
-    color: white
+    background-color: #0c1938;
+    color: #e8efff;
+    
+
+}
+
+.navbar__logo{
+
 }
 .sites{
 
@@ -20,3 +32,4 @@
 .comoTrabalhamos{
 
 }
+.footer{}

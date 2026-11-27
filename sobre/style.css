@@ -1,3 +1,9 @@
+/* ==========================================================================
+   sobre/style.css — estilos específicos da página Sobre
+   Usa os tokens do base.css. Seções alternam entre escuro e branco.
+   ========================================================================== */
+
+/* Cores locais das seções claras (derivadas da paleta Orion) */
 :root {
     --light-bg: #ffffff;
     --light-soft: #f1f6ff;
@@ -121,7 +127,7 @@
     transform: translateY(-3px);
 }
 
-.panel h2 {
+.panel h3 {
     margin-bottom: var(--space-4);
     font-size: var(--text-xl);
 }
@@ -129,8 +135,8 @@
 /* ---------- Valores ---------- */
 .values {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: var(--space-6);
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--space-4);
 }
 
 .value {
@@ -157,8 +163,117 @@
 
 .value h3 {
     margin-bottom: var(--space-2);
-    font-size: var(--text-lg);
+    font-size: 1.05rem;
     color: var(--light-text);
+}
+
+/* ---------- Propósito (Por que existimos?) ---------- */
+.statement {
+    margin-bottom: var(--space-12);
+}
+
+.statement__text {
+    max-width: 40ch;
+    margin-top: var(--space-6);
+    font-size: clamp(1.25rem, 2.6vw, 1.75rem);
+    line-height: 1.4;
+    font-weight: 500;
+    color: var(--text);
+}
+
+/* ---------- Cabeçalho de seção com texto de apoio ---------- */
+.section__lead {
+    max-width: 56ch;
+    margin-top: var(--space-4);
+    font-size: var(--text-lg);
+}
+
+/* Cards em grade 2x2 (diferenciais) precisam de respiro vertical */
+.cards-2 {
+    row-gap: var(--space-6);
+}
+
+/* ---------- Equipe ---------- */
+.team__label {
+    margin: var(--space-8) 0 var(--space-4);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--light-muted);
+}
+
+.team {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+}
+
+.member {
+    padding: var(--space-6);
+    background: var(--light-soft);
+    border: 1px solid var(--light-border);
+    border-radius: var(--radius-lg);
+    transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.member:hover {
+    border-color: var(--orion-500);
+    box-shadow: 0 10px 30px rgba(47, 123, 255, 0.14);
+    transform: translateY(-3px);
+}
+
+.member__avatar {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: var(--space-4);
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--text-on-brand);
+    background: linear-gradient(135deg, var(--orion-500), var(--accent-500));
+    border-radius: var(--radius-full);
+}
+
+.member h4 {
+    color: var(--light-text);
+}
+
+.member__role {
+    display: inline-block;
+    margin: var(--space-2) 0 var(--space-3);
+    padding: 2px var(--space-3);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--orion-600);
+    background: var(--light-bg);
+    border: 1px solid var(--light-border);
+    border-radius: var(--radius-full);
+}
+
+.section--light .member__skill {
+    margin-bottom: var(--space-2);
+    font-weight: 600;
+    color: var(--light-text);
+}
+
+/* Destaque sobre colaboração */
+.callout {
+    margin-top: var(--space-12);
+    padding: var(--space-8);
+    background: linear-gradient(160deg, var(--bg-elevated), var(--bg-surface));
+    border-left: 4px solid var(--accent-400);
+    border-radius: var(--radius-lg);
+}
+
+.callout h3 {
+    margin-bottom: var(--space-3);
+    font-size: var(--text-xl);
+    color: var(--text);
+}
+
+.section--light .callout p {
+    color: var(--text-muted);
 }
 
 /* ---------- Chamada final ---------- */
@@ -183,7 +298,17 @@
 }
 
 /* ---------- Responsivo ---------- */
+@media (max-width: 1100px) {
+    .values {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 820px) {
+    .team {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .split,
     .cards-2 {
         grid-template-columns: 1fr;
@@ -191,6 +316,17 @@
     }
 
     .panel {
+        padding: var(--space-6);
+    }
+}
+
+@media (max-width: 560px) {
+    .values,
+    .team {
+        grid-template-columns: 1fr;
+    }
+
+    .callout {
         padding: var(--space-6);
     }
 }

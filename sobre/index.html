@@ -6,13 +6,18 @@
     <title>Sobre | ORION Technologies</title>
     <meta name="description" content="Conheça a história, a missão e os valores da Orion Technologies, empresa de engenharia de software do Recife.">
 
+    <!-- Fonte Inter (Google Fonts) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Ordem importante: base.css (identidade visual) primeiro, style.css (página) depois -->
     <link rel="stylesheet" href="../base.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- ===== NAVBAR UNIVERSAL ===== -->
     <header class="navbar">
         <div class="container navbar__inner">
 
@@ -45,8 +50,11 @@
 
         </div>
     </header>
+    <!-- ===== FIM DA NAVBAR ===== -->
 
     <main>
+
+        <!-- Hero -->
         <section class="hero">
             <div class="container">
                 <p class="eyebrow">Sobre a Orion Technologies</p>
@@ -70,19 +78,26 @@
             </div>
         </section>
 
-        <!-- Visão e missão -->
+        <!-- Propósito, visão e missão -->
         <section class="section section--dark">
-            <div class="container cards-2">
-                <article class="panel">
-                    <p class="eyebrow">Visão</p>
-                    <h2>Para onde vamos?</h2>
-                    <p>Na Orion Technologies, enxergamos um futuro onde a tecnologia é o principal caminho para transformar negócios. Nosso objetivo é crescer como uma empresa de referência em engenharia de software, desenvolvendo soluções inteligentes que conectem inovação, eficiência e resultados.</p>
-                </article>
-                <article class="panel">
-                    <p class="eyebrow">Missão</p>
-                    <h2>Nossa missão</h2>
-                    <p>Desenvolver soluções tecnológicas inovadoras e personalizadas, solucionando problemas e impulsionando o crescimento das empresas.</p>
-                </article>
+            <div class="container">
+                <div class="statement">
+                    <p class="eyebrow">Propósito</p>
+                    <h2>Por que existimos?</h2>
+                    <p class="statement__text">Transformar ideias em soluções tecnológicas que simplificam processos, conectam pessoas e criam novas possibilidades para empresas e sociedade.</p>
+                </div>
+                <div class="cards-2">
+                    <article class="panel">
+                        <p class="eyebrow">Visão</p>
+                        <h3>Para onde vamos?</h3>
+                        <p>Na Orion Technologies, enxergamos um futuro onde a tecnologia é o principal caminho para transformar negócios. Nosso objetivo é crescer como uma empresa de referência em engenharia de software, desenvolvendo soluções inteligentes que conectem inovação, eficiência e resultados.</p>
+                    </article>
+                    <article class="panel">
+                        <p class="eyebrow">Missão</p>
+                        <h3>Nossa missão</h3>
+                        <p>Desenvolver soluções tecnológicas inovadoras e personalizadas, solucionando problemas e impulsionando o crescimento das empresas.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
@@ -94,35 +109,111 @@
                     <h2>Nossos valores</h2>
                 </div>
                 <ul class="values">
-                    <li class="value">
-                        <span class="value__num">01</span>
-                        <h3>Inovação</h3>
-                        <p>Buscar constantemente novas ideias e tecnologias.</p>
-                    </li>
-                    <li class="value">
-                        <span class="value__num">02</span>
-                        <h3>Excelência</h3>
-                        <p>Entregar soluções eficientes e de qualidade.</p>
-                    </li>
-                    <li class="value">
-                        <span class="value__num">03</span>
-                        <h3>Compromisso</h3>
-                        <p>Valorizar cada projeto e a necessidade de cada cliente.</p>
-                    </li>
-                    <li class="value">
-                        <span class="value__num">04</span>
-                        <h3>Transparência</h3>
-                        <p>Construir relações de confiança e parceria.</p>
-                    </li>
-                    <li class="value">
-                        <span class="value__num">05</span>
-                        <h3>Evolução</h3>
-                        <p>Aprender, aprimorar e acompanhar o futuro da tecnologia.</p>
-                    </li>
+                    <li class="value"><span class="value__num">01</span><h3>Inovação</h3><p>Buscar constantemente novas ideias e tecnologias.</p></li>
+                    <li class="value"><span class="value__num">02</span><h3>Excelência</h3><p>Entregar soluções eficientes e de qualidade.</p></li>
+                    <li class="value"><span class="value__num">03</span><h3>Compromisso</h3><p>Valorizar cada projeto e a necessidade de cada cliente.</p></li>
+                    <li class="value"><span class="value__num">04</span><h3>Transparência</h3><p>Construir relações de confiança e parceria.</p></li>
+                    <li class="value"><span class="value__num">05</span><h3>Evolução</h3><p>Aprender, aprimorar e acompanhar o futuro da tecnologia.</p></li>
+                    <li class="value"><span class="value__num">06</span><h3>Ética</h3><p>Agir com responsabilidade, respeito e integridade em cada decisão.</p></li>
+                    <li class="value"><span class="value__num">07</span><h3>Colaboração</h3><p>Construir soluções melhores por meio do trabalho em equipe.</p></li>
+                    <li class="value"><span class="value__num">08</span><h3>Adaptabilidade</h3><p>Acompanhar mudanças e transformar desafios em oportunidades.</p></li>
+                    <li class="value"><span class="value__num">09</span><h3>Foco no Cliente</h3><p>Desenvolver soluções que atendam às necessidades reais de cada cliente.</p></li>
+                    <li class="value"><span class="value__num">10</span><h3>Criatividade</h3><p>Explorar novas perspectivas para desenvolver soluções originais.</p></li>
                 </ul>
             </div>
         </section>
 
+        <!-- Diferenciais -->
+        <section class="section section--dark">
+            <div class="container">
+                <div class="section__head">
+                    <p class="eyebrow">Nossos diferenciais</p>
+                    <h2>Tecnologia com propósito e estratégia.</h2>
+                    <p class="section__lead">O que torna a ORION diferente de outras empresas de tecnologia.</p>
+                </div>
+                <!-- TROCAR: textos dos diferenciais são hipotéticos -->
+                <div class="cards-2">
+                    <article class="panel">
+                        <h3>Soluções sob medida</h3>
+                        <p>Cada projeto parte da realidade do cliente. Nada de fórmula pronta: desenhamos o sistema para o problema real do negócio.</p>
+                    </article>
+                    <article class="panel">
+                        <h3>Estratégia antes do código</h3>
+                        <p>Entendemos o objetivo e planejamos a solução antes de programar, para que a tecnologia gere resultado e não apenas entrega.</p>
+                    </article>
+                    <article class="panel">
+                        <h3>Equipe colaborativa</h3>
+                        <p>Alunos e orientadores trabalham juntos em cada etapa, unindo energia de quem está aprendendo e experiência de quem orienta.</p>
+                    </article>
+                    <article class="panel">
+                        <h3>Parceria transparente</h3>
+                        <p>Comunicação clara, prazos combinados e acompanhamento próximo, do primeiro contato até a entrega.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipe -->
+        <section class="section section--light">
+            <div class="container">
+                <div class="section__head">
+                    <p class="eyebrow">Nosso time</p>
+                    <h2>Pessoas que constroem o futuro.</h2>
+                    <p class="section__lead">Conheça os profissionais por trás da Orion, suas especialidades e como cada um contribui para o resultado final.</p>
+                </div>
+
+                <!-- TROCAR: especialidades e descrições são hipotéticas; confirmar sobrenomes dos alunos -->
+                <h3 class="team__label">Orientadores</h3>
+                <ul class="team">
+                    <li class="member">
+                        <div class="member__avatar" aria-hidden="true">GR</div>
+                        <h4>Gabriel Rocha</h4>
+                        <span class="member__role">Orientador</span>
+                        <p class="member__skill">Engenharia de software</p>
+                        <p>Orienta a arquitetura dos projetos e garante qualidade técnica em cada entrega.</p>
+                    </li>
+                    <li class="member">
+                        <div class="member__avatar" aria-hidden="true">GP</div>
+                        <h4>Gabriel Primo</h4>
+                        <span class="member__role">Orientador</span>
+                        <p class="member__skill">Gestão de projetos</p>
+                        <p>Acompanha prazos, prioridades e o diálogo com os clientes ao longo do projeto.</p>
+                    </li>
+                </ul>
+
+                <h3 class="team__label">Alunos</h3>
+                <ul class="team">
+                    <li class="member">
+                        <div class="member__avatar" aria-hidden="true">M</div>
+                        <h4>Matheus</h4> <!-- TROCAR: incluir sobrenome -->
+                        <span class="member__role">Aluno</span>
+                        <p class="member__skill">Desenvolvimento front-end</p>
+                        <p>Transforma o design em páginas rápidas, acessíveis e responsivas.</p>
+                    </li>
+                    <li class="member">
+                        <div class="member__avatar" aria-hidden="true">R</div>
+                        <h4>Reinan</h4> <!-- TROCAR: incluir sobrenome -->
+                        <span class="member__role">Aluno</span>
+                        <p class="member__skill">Back-end e banco de dados</p>
+                        <p>Cuida da lógica, da segurança e da organização dos dados por trás dos sistemas.</p>
+                    </li>
+                    <li class="member">
+                        <div class="member__avatar" aria-hidden="true">C</div>
+                        <h4>Caio</h4> <!-- TROCAR: incluir sobrenome -->
+                        <span class="member__role">Aluno</span>
+                        <p class="member__skill">Design de interfaces (UI/UX)</p>
+                        <p>Desenha experiências claras e agradáveis, pensando em quem vai usar o produto.</p>
+                    </li>
+                </ul>
+
+                <div class="callout">
+                    <h3>Por que a colaboração importa?</h3>
+                    <p>Nenhum projeto bom nasce sozinho. Quando orientação, design e desenvolvimento trabalham juntos, as ideias ganham qualidade, os erros aparecem cedo e a solução final fica mais forte para o cliente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chamada final -->
         <section class="cta">
             <div class="container cta__inner">
                 <h2>Tem um desafio para a sua empresa?</h2>
